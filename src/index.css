@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #ffffff;
+  background-color: #0f1115;
+  font-family: Inter, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f1115;
+  color: #ffffff;
+}
+
+/* Leaflet divIcon markers: remove default white tile behind custom dots */
+.leaflet-container .leaflet-div-icon {
+  background: transparent !important;
+  border: none !important;
+}
